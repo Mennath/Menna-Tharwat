@@ -85,7 +85,10 @@ public/
 - Language toggle is built in; Arabic layout uses RTL automatically.
 - The contact button uses `mailto:`. A backend contact form is not included.
 - Project thumbnails are CSS mockups, so you can replace them with screenshots later.
+<<<<<<< HEAD
 
 
 ### Project preview images
 Project cards use locally bundled SVG preview illustrations in `public/images`, so they do not depend on paid screenshot services or external image authorization. These are representative UI previews, not screenshots captured from the live websites.
+=======
+>>>>>>> b22021ab4c33564708e64806ad3f37b5001f9f4d
