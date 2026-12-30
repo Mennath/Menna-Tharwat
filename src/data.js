@@ -1,4 +1,3 @@
-
 export const projects = [
   {
     number: "01",
@@ -96,6 +95,22 @@ export const projects = [
     tone: "from-sky-100 via-cyan-50 to-white",
     symbol: "DATA",
   },
+  {
+    number: "07",
+    title: "AutoWise",
+    titleAr: "أوتو وايز",
+    description:
+      "A modern web application deployed on Vercel.",
+    descriptionAr:
+      "تطبيق ويب عصري منشور على منصة Vercel.",
+    tags: ["React", "JavaScript", "Web UI"],
+    category: "Web",
+    link: "https://autowise-five.vercel.app/",
+    github: "",
+    preview: "",
+    tone: "from-slate-100 via-blue-50 to-white",
+    symbol: "AUTOWISE",
+  },
 ];
 
 export const skills = [
@@ -106,3 +121,4 @@ export const skills = [
   { name: "Tailwind CSS", level: "Intermediate", width: "82%" },
   { name: "Git & GitHub", level: "Good", width: "72%" },
 ];
+```[cite: 390]
