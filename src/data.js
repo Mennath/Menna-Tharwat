@@ -121,4 +121,3 @@ export const skills = [
   { name: "Tailwind CSS", level: "Intermediate", width: "82%" },
   { name: "Git & GitHub", level: "Good", width: "72%" },
 ];
-```[cite: 390]
